@@ -1,0 +1,1 @@
+<svg viewBox="0 0 170 170" xmlns="http://www.w3.org/2000/svg" role="img"><title>Paper grain</title><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" stitchTiles="stitch"/></filter><path filter="url(#grain)" opacity=".9" d="M0 0H170V170H0Z"/></svg>
